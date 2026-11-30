@@ -1,0 +1,39 @@
+{
+  "name": "Downfall Night",
+  "dataColors": ["#7C5CFF", "#4F8EF7", "#2EC4B6", "#F5A524", "#E5484D", "#A78BFA", "#5CC8FF", "#F28CB1"],
+  "background": "#131A2E",
+  "foreground": "#E8EBF5",
+  "tableAccent": "#7C5CFF",
+  "good": "#2EC4B6",
+  "neutral": "#F5A524",
+  "bad": "#E5484D",
+  "minimum": "#1B2140",
+  "center": "#5B47C9",
+  "maximum": "#A78BFA",
+  "textClasses": {
+    "callout": { "fontFace": "Segoe UI Semibold", "fontSize": 22, "color": "#FFFFFF" },
+    "title": { "fontFace": "Segoe UI Semibold", "fontSize": 12, "color": "#E8EBF5" },
+    "header": { "fontFace": "Segoe UI Semibold", "fontSize": 11, "color": "#E8EBF5" },
+    "label": { "fontFace": "Segoe UI", "fontSize": 9, "color": "#8A93AD" }
+  },
+  "visualStyles": {
+    "*": {
+      "*": {
+        "background": [{ "show": false }],
+        "border": [{ "show": false }],
+        "dropShadow": [{ "show": false }],
+        "visualHeader": [{ "show": false }],
+        "title": [{ "show": false }],
+        "categoryAxis": [{ "labelColor": { "solid": { "color": "#8A93AD" } }, "gridlineShow": false }],
+        "valueAxis": [{ "labelColor": { "solid": { "color": "#8A93AD" } }, "gridlineColor": { "solid": { "color": "#232B45" } } }],
+        "legend": [{ "labelColor": { "solid": { "color": "#8A93AD" } } }]
+      }
+    },
+    "page": {
+      "*": {
+        "background": [{ "color": { "solid": { "color": "#0B0F1E" } }, "transparency": 0 }],
+        "outspace": [{ "color": { "solid": { "color": "#0B0F1E" } }, "transparency": 0 }]
+      }
+    }
+  }
+}

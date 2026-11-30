@@ -73,3 +73,8 @@ web/node_modules/
 web/.next/
 web/out/
 web/next-env.d.ts
+
+# Power BI scratch exports (regenerable)
+powerbi/*.pdf
+powerbi/linkedin-post.md
+powerbi/data/

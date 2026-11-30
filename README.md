@@ -13,6 +13,16 @@ down.
 > fixes the coverage floor and the validation threshold that have to be cleared
 > first, and both were written before the estimator existed.
 
+
+## Power BI dashboard
+
+Two pages, built from [`powerbi/prepare.py`](powerbi/prepare.py): **Ridership** (130.2M trips, Jan 2024 – Oct 2026)
+and **Stockouts** (354,816 empty-station episodes, 21 Aug – 22 Nov 2026).
+Open [`powerbi/Downfall Dashboard.pbix`](powerbi/) in the free Power BI Desktop to explore it.
+
+![Stockouts page](powerbi/downfall-stockouts.png)
+![Ridership page](powerbi/downfall-ridership.png)
+
 ---
 
 ## The problem, in one example
