@@ -6937,7 +6937,7 @@
 "short": "8566.05"
 },
 "36ddce8f-bd83-4a05-b601-b526fb4d8628": {
-"cap": 21,
+"cap": 0,
 "lat": 40.67015,
 "lon": -73.92538,
 "name": "Buffalo Ave & St John's Pl",
@@ -8526,7 +8526,7 @@
 "short": "3353.04"
 },
 "62f8f806-bd04-4282-9c5d-ad4293644e3c": {
-"cap": 1,
+"cap": 21,
 "lat": 40.847798,
 "lon": -73.901883,
 "name": "E Tremont Ave & E 176 St",
@@ -8918,7 +8918,7 @@
 "short": "4611.03"
 },
 "66db3f62-0aca-11e7-82f6-3863bb44ef7c": {
-"cap": 55,
+"cap": 56,
 "lat": 40.69327018,
 "lon": -73.97703874,
 "name": "Myrtle Ave & St Edwards St",
@@ -11613,7 +11613,7 @@
 "short": "4339.01"
 },
 "66dde9af-0aca-11e7-82f6-3863bb44ef7c": {
-"cap": 27,
+"cap": 0,
 "lat": 40.668127,
 "lon": -73.98377641,
 "name": "6 Ave & 9 St",
