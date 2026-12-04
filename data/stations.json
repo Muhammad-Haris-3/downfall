@@ -6271,6 +6271,20 @@
 "name": "Grove St PATH",
 "short": "JC115"
 },
+"2292435481146444776": {
+"cap": 22,
+"lat": 40.81144,
+"lon": -73.94682,
+"name": "Adam Clayton Powell Blvd & W 129 St",
+"short": "7774.13"
+},
+"2293934543016498486": {
+"cap": 0,
+"lat": 40.643648,
+"lon": -73.972704,
+"name": "E 7 St & Beverley Rd",
+"short": "3080.02"
+},
 "22ab59a8-0af4-4101-9350-a7af88e37c2e": {
 "cap": 19,
 "lat": 40.820003,
@@ -14999,13 +15013,6 @@
 "lon": -73.913303,
 "name": "Sedgwick Ave & Hall of Fame Terrace",
 "short": "8539.02"
-},
-"b79bb851-130f-473d-83fc-f602aa0a4ca9": {
-"cap": 22,
-"lat": 40.812346,
-"lon": -73.946168,
-"name": "Adam Clayton Powell Blvd & W 130 St",
-"short": "7774.02"
 },
 "b79c8433-9dd1-4d68-9156-7f2c2162bafe": {
 "cap": 28,
