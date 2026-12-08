@@ -1,0 +1,27 @@
+{
+  "month": "202611",
+  "source_file": "202611.zip",
+  "source_members": [
+    "202611-citibike-tripdata-part1.csv",
+    "202611-citibike-tripdata-part2.csv",
+    "202611-citibike-tripdata-part3.csv",
+    "202611-citibike-tripdata-part4.csv"
+  ],
+  "rows_raw": 3729718,
+  "dropped": {
+    "started_at_unparseable": 0,
+    "started_at_dst_ambiguous": 8998,
+    "ended_at_unparseable": 0,
+    "ended_at_dst_ambiguous": 9511
+  },
+  "departures_counted": 3718872,
+  "arrivals_counted": 3707977,
+  "station_hours": 1026623,
+  "distinct_stations": 2448,
+  "utc_span": [
+    "2026-11-01 04:00:00+00:00",
+    "2026-12-01 21:00:00+00:00"
+  ],
+  "output": "trip_counts_202611.parquet",
+  "output_bytes": 3335951
+}
