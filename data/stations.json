@@ -21,7 +21,7 @@
 "short": "6225.03"
 },
 "0096fecb-3a56-4585-9204-aa9554f7bc49": {
-"cap": 47,
+"cap": 48,
 "lat": 40.72479007746337,
 "lon": -73.98430064320564,
 "name": "E 5 St & Ave A",
@@ -8652,7 +8652,7 @@
 "short": "7855.03"
 },
 "65e7908a-a73e-4f8e-9967-0d0677f62bc4": {
-"cap": 24,
+"cap": 23,
 "lat": 40.690434,
 "lon": -73.903737,
 "name": "Knickerbocker Ave & Moffat St",
@@ -11305,7 +11305,7 @@
 "short": "JC018"
 },
 "66dd8bd9-0aca-11e7-82f6-3863bb44ef7c": {
-"cap": 27,
+"cap": 26,
 "lat": 40.743,
 "lon": -73.93561,
 "name": "47 Ave & 31 St",
@@ -14035,7 +14035,7 @@
 "short": "3665.06"
 },
 "989fdf95-cfb9-475c-ba0c-3152fd3a16e0": {
-"cap": 0,
+"cap": 21,
 "lat": 40.651654,
 "lon": -73.981231,
 "name": "McDonald Ave & Vanderbilt St",
@@ -15449,7 +15449,7 @@
 "short": "7567.06"
 },
 "c066c90a-efb1-4f8b-aa15-38ba4edd4ebc": {
-"cap": 0,
+"cap": 20,
 "lat": 40.67686,
 "lon": -73.93607,
 "name": "Pacific St & Troy Ave",
