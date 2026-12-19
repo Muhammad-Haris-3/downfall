@@ -28,7 +28,7 @@
 "short": "5626.06"
 },
 "00d3e65e-b614-4408-aaa9-939ed96ce645": {
-"cap": 53,
+"cap": 0,
 "lat": 40.735918,
 "lon": -74.000939,
 "name": "Perry St & Greenwich Ave",
@@ -10472,7 +10472,7 @@
 "short": "4392.04"
 },
 "66dcc047-0aca-11e7-82f6-3863bb44ef7c": {
-"cap": 23,
+"cap": 0,
 "lat": 40.686312,
 "lon": -73.935775,
 "name": "Lewis Ave & Madison St",
@@ -14112,7 +14112,7 @@
 "short": "5659.11"
 },
 "9a37d8a1-990b-484c-9603-262dbd1165cc": {
-"cap": 19,
+"cap": 0,
 "lat": 40.7107,
 "lon": -73.90525,
 "name": "Bleecker St & Forest Ave",
