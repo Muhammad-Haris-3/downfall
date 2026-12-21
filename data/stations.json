@@ -2372,13 +2372,6 @@
 "name": "Waldron St & 108 St",
 "short": "6020.02"
 },
-"1849472937682331830": {
-"cap": 0,
-"lat": 40.73049,
-"lon": -73.99572,
-"name": "Pillar Washington Square E",
-"short": "5755.09_Pillar"
-},
 "1849747691035224144": {
 "cap": 15,
 "lat": 40.751889392240685,
@@ -9730,7 +9723,7 @@
 "short": "5216.04"
 },
 "66dc0bbd-0aca-11e7-82f6-3863bb44ef7c": {
-"cap": 37,
+"cap": 27,
 "lat": 40.70224,
 "lon": -73.982578,
 "name": "Front St & Gold St",
@@ -12404,7 +12397,7 @@
 "short": "5470.10"
 },
 "66de871c-0aca-11e7-82f6-3863bb44ef7c": {
-"cap": 47,
+"cap": 59,
 "lat": 40.79313480986663,
 "lon": -73.97700369358063,
 "name": "Riverside Dr & W 91 St",
@@ -14392,7 +14385,7 @@
 "short": "8563.06"
 },
 "a35d03cf-bd72-4da4-a4ac-bd25b3f8dce3": {
-"cap": 0,
+"cap": 27,
 "lat": 40.69064807082943,
 "lon": -73.95746178925037,
 "name": "DeKalb Ave & Franklin Ave",
