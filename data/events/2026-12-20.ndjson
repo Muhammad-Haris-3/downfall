@@ -13494,3 +13494,16 @@
 {"ev":"close","st":"c3062f44-c5b9-4650-a4ec-cc66cbf5b944","k":"empty","ts":1797811039,"run":"d5084c653e0b"}
 {"ev":"close","st":"b6a4770e-9077-4a0e-a0fb-b45b1d457559","k":"full","ts":1797811039,"run":"d5084c653e0b"}
 {"ev":"close","st":"66dd4356-0aca-11e7-82f6-3863bb44ef7c","k":"full","ts":1797811039,"run":"d5084c653e0b"}
+{"ev":"open","st":"c066c90a-efb1-4f8b-aa15-38ba4edd4ebc","k":"empty","ts":1797811049,"run":"d5084c653e0b"}
+{"ev":"open","st":"66dde7dc-0aca-11e7-82f6-3863bb44ef7c","k":"empty","ts":1797811041,"run":"d5084c653e0b"}
+{"ev":"open","st":"b4ae292d-5e89-4c58-8154-0496893394b5","k":"empty","ts":1797811055,"run":"d5084c653e0b"}
+{"ev":"open","st":"af72781c-fe0b-4b73-a7df-201f9780ea9c","k":"full","ts":1797811081,"run":"d5084c653e0b"}
+{"ev":"close","st":"9a52fbc1-d87a-4a65-941d-12fd55dbcdde","k":"full","ts":1797811099,"run":"d5084c653e0b"}
+{"ev":"close","st":"66dd3d7f-0aca-11e7-82f6-3863bb44ef7c","k":"full","ts":1797811099,"run":"d5084c653e0b"}
+{"ev":"close","st":"66dbe571-0aca-11e7-82f6-3863bb44ef7c","k":"full","ts":1797811099,"run":"d5084c653e0b"}
+{"ev":"close","st":"66dcac42-0aca-11e7-82f6-3863bb44ef7c","k":"full","ts":1797811099,"run":"d5084c653e0b"}
+{"ev":"close","st":"2126623405008140358","k":"full","ts":1797811099,"run":"d5084c653e0b"}
+{"ev":"close","st":"1869753484503987044","k":"empty","ts":1797811099,"run":"d5084c653e0b"}
+{"ev":"close","st":"66dc686c-0aca-11e7-82f6-3863bb44ef7c","k":"offline","ts":1797811099,"run":"d5084c653e0b"}
+{"ev":"close","st":"66dbf667-0aca-11e7-82f6-3863bb44ef7c","k":"full","ts":1797811099,"run":"d5084c653e0b"}
+{"ev":"close","st":"66dc7802-0aca-11e7-82f6-3863bb44ef7c","k":"empty","ts":1797811099,"run":"d5084c653e0b"}
