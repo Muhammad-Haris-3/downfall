@@ -427,7 +427,7 @@
 "short": "8084.03"
 },
 "0c923abb-298a-4a47-b132-9fae73cc59e6": {
-"cap": 0,
+"cap": 42,
 "lat": 40.74005708567285,
 "lon": -74.0052741765976,
 "name": "Hudson St & W 13 St",
@@ -8365,7 +8365,7 @@
 "short": "8044.09"
 },
 "5db1fefa-0f10-4c58-a7ce-113f3164ced8": {
-"cap": 18,
+"cap": 19,
 "lat": 40.75742,
 "lon": -73.945133,
 "name": "40 Ave & 9 St",
@@ -8967,7 +8967,7 @@
 "short": "4659.02"
 },
 "66db3fc9-0aca-11e7-82f6-3863bb44ef7c": {
-"cap": 35,
+"cap": 50,
 "lat": 40.73535398,
 "lon": -74.00483091,
 "name": "Perry St & Bleecker St",
@@ -10913,7 +10913,7 @@
 "short": "6429.01"
 },
 "66dd3cb4-0aca-11e7-82f6-3863bb44ef7c": {
-"cap": 23,
+"cap": 35,
 "lat": 40.75325964,
 "lon": -73.94335788,
 "name": "21 St & Queens Plaza N",
@@ -15421,7 +15421,7 @@
 "short": "5794.05"
 },
 "bfea6c5b-2e1a-42c5-8199-2ded6042d57b": {
-"cap": 27,
+"cap": 26,
 "lat": 40.8125511,
 "lon": -73.9492286,
 "name": "Frederick Douglass Blvd & W 129 St",
