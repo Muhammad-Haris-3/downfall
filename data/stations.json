@@ -4123,7 +4123,7 @@
 "short": "JC127"
 },
 "2111353842893366258": {
-"cap": 35,
+"cap": 0,
 "lat": 40.76194,
 "lon": -73.92513,
 "name": "Broadway & 31 St",
@@ -13895,7 +13895,7 @@
 "short": "7954.12"
 },
 "9459fca8-b044-4ed1-8f2c-c5db11ba868f": {
-"cap": 32,
+"cap": 0,
 "lat": 40.86814,
 "lon": -73.88145,
 "name": "Botanical Sq & Webster Ave",
@@ -14518,7 +14518,7 @@
 "short": "7342.01"
 },
 "a724eb92-55ca-4b9f-9a87-c2e87b3cbd40": {
-"cap": 21,
+"cap": 0,
 "lat": 40.850036,
 "lon": -73.912785,
 "name": "W Tremont Ave & Grand Ave",
