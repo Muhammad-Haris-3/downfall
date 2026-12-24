@@ -40,5 +40,8 @@ jobs:
       - name: floor progress
         # Never gates anything - exposure.py exits non-zero until the floor is
         # met, which is its whole job, so its status is explicitly ignored here.
+        # numpy is its one dependency; without it this crashed unseen on every run.
         if: always()
-        run: python analysis/exposure.py || true
+        run: |
+          pip install -q numpy
+          python analysis/exposure.py || true
