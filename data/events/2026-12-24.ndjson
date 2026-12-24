@@ -2983,3 +2983,16 @@
 {"ev":"close","st":"66ddbd20-0aca-11e7-82f6-3863bb44ef7c","k":"full","ts":1798110979,"run":"8e7e0095f7f9"}
 {"ev":"close","st":"2124035976827702128","k":"empty","ts":1798111107,"run":"8e7e0095f7f9"}
 {"ev":"close","st":"1fba77e2-66ab-4e9c-9f9a-4ec4f11fd80b","k":"empty","ts":1798111107,"run":"8e7e0095f7f9"}
+{"ev":"close","st":"cae4f2f4-9642-474c-95cc-6cc07592f120","k":"empty","ts":1798111159,"run":"8e7e0095f7f9"}
+{"ev":"open","st":"5a6218aa-c5b7-4436-93c1-dee7cb5322d9","k":"empty","ts":1798111452,"run":"8e7e0095f7f9"}
+{"ev":"close","st":"66dcb9f7-0aca-11e7-82f6-3863bb44ef7c","k":"empty","ts":1798111569,"run":"8e7e0095f7f9"}
+{"ev":"open","st":"2250948490437718122","k":"full","ts":1798111586,"run":"8e7e0095f7f9"}
+{"ev":"close","st":"66dc73b0-0aca-11e7-82f6-3863bb44ef7c","k":"full","ts":1798111629,"run":"8e7e0095f7f9"}
+{"ev":"open","st":"a958a8af-a0cc-4bca-9114-93c74ce3c693","k":"offline","ts":1798111348,"run":"8e7e0095f7f9"}
+{"ev":"close","st":"66dbcdfc-0aca-11e7-82f6-3863bb44ef7c","k":"empty","ts":1798111750,"run":"8e7e0095f7f9"}
+{"ev":"open","st":"bdc116cd-4d63-4693-846c-ec5073314007","k":"offline","ts":1798111447,"run":"8e7e0095f7f9"}
+{"ev":"close","st":"bdc116cd-4d63-4693-846c-ec5073314007","k":"empty","ts":1798112059,"run":"8e7e0095f7f9"}
+{"ev":"close","st":"66dd1c7f-0aca-11e7-82f6-3863bb44ef7c","k":"full","ts":1798112479,"run":"8e7e0095f7f9"}
+{"ev":"close","st":"0575e356-72f4-4251-8e15-574cf60bd190","k":"full","ts":1798112539,"run":"8e7e0095f7f9"}
+{"ev":"open","st":"66dbcbbc-0aca-11e7-82f6-3863bb44ef7c","k":"full","ts":1798112567,"run":"8e7e0095f7f9"}
+{"ev":"close","st":"1880643497376459348","k":"empty","ts":1798112599,"run":"8e7e0095f7f9"}
