@@ -2376,7 +2376,7 @@
 "cap": 100,
 "lat": 40.73049,
 "lon": -73.99572,
-"name": "Pillar Washington Square E",
+"name": "Washington Square E",
 "short": "5755.09_Pillar"
 },
 "1849747691035224144": {
@@ -11704,7 +11704,7 @@
 "short": "4422.05"
 },
 "66dded11-0aca-11e7-82f6-3863bb44ef7c": {
-"cap": 39,
+"cap": 38,
 "lat": 40.7817212,
 "lon": -73.94594,
 "name": "1 Ave & E 94 St",
