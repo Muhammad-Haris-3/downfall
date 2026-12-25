@@ -2372,13 +2372,6 @@
 "name": "Waldron St & 108 St",
 "short": "6020.02"
 },
-"1849472937682331830": {
-"cap": 100,
-"lat": 40.73049,
-"lon": -73.99572,
-"name": "Washington Square E",
-"short": "5755.09_Pillar"
-},
 "1849747691035224144": {
 "cap": 15,
 "lat": 40.751889392240685,
@@ -7119,7 +7112,7 @@
 "short": "5616.08"
 },
 "3b530cff-dd26-4cfd-b570-a85fd53354fe": {
-"cap": 15,
+"cap": 48,
 "lat": 40.711444,
 "lon": -74.014847,
 "name": "West St & Liberty St",
@@ -9133,6 +9126,13 @@
 "lon": -73.984844,
 "name": "Madison St & Montgomery St",
 "short": "5262.09"
+},
+"66db67d2-0aca-11e7-82f6-3863bb44ef7c": {
+"cap": 100,
+"lat": 40.73049393,
+"lon": -73.9957214,
+"name": "Washington Square E",
+"short": "5755.09"
 },
 "66db6889-0aca-11e7-82f6-3863bb44ef7c": {
 "cap": 34,
@@ -16485,7 +16485,7 @@
 "short": "4014.01"
 },
 "d9bc0b3e-1af8-4cb6-a082-8ef1245ef329": {
-"cap": 24,
+"cap": 23,
 "lat": 40.8013066,
 "lon": -73.9398167,
 "name": "Lexington Ave & E 120 St",
